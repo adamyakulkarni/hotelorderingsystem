@@ -208,6 +208,82 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; margin: 0; }
 .modal .kv { text-align: left; margin-bottom: 1.25rem; }
 .modal .btn + .btn { margin-top: .6rem; }
 
+/* ==========================================================================
+   Header Auth Navigation & User Pill
+   ========================================================================== */
+.nav-auth { display: flex; align-items: center; gap: .6rem; }
+.user-pill { display: inline-flex; align-items: center; gap: .5rem; background: var(--bg); border: 1px solid var(--line); padding: .35rem .75rem; border-radius: 999px; font-size: .88rem; font-weight: 700; }
+.user-pill .role-badge { font-size: .72rem; text-transform: uppercase; padding: .15rem .45rem; border-radius: 999px; font-weight: 800; }
+.btn-sm { padding: .4rem .8rem; font-size: .88rem; border-radius: 8px; }
+
+/* ==========================================================================
+   Badges
+   ========================================================================== */
+.badge { display: inline-flex; align-items: center; padding: .2rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.badge-admin { background: #805AD5; color: #fff; }
+.badge-rest { background: #3182CE; color: #fff; }
+.badge-user { background: #718096; color: #fff; }
+.badge-ok { background: var(--ok-soft); color: var(--ok-ink); }
+.badge-warn { background: var(--warn-soft); color: #B7791F; }
+.badge-bad { background: var(--bad-soft); color: var(--bad-ink); }
+
+/* ==========================================================================
+   Tabs
+   ========================================================================== */
+.tab-bar { display: flex; gap: .5rem; border-bottom: 2px solid var(--line); margin: 1.5rem 0 1.75rem; overflow-x: auto; padding-bottom: 2px; }
+.tab-btn { background: none; border: none; padding: .65rem 1.1rem; font-weight: 700; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -2px; border-radius: 6px 6px 0 0; transition: color .15s, border-color .15s; font-size: .95rem; white-space: nowrap; }
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--accent-dark); border-bottom-color: var(--accent); background: rgba(229,71,15,.04); }
+
+/* ==========================================================================
+   Stats Cards Grid
+   ========================================================================== */
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; display: flex; flex-direction: column; gap: .35rem; }
+.stat-num { font-family: var(--display); font-size: 2rem; font-weight: 800; color: var(--ink); line-height: 1.1; }
+.stat-label { color: var(--muted); font-size: .88rem; font-weight: 600; }
+
+/* ==========================================================================
+   Data Tables
+   ========================================================================== */
+.data-table-wrap { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow-x: auto; margin-bottom: 2rem; }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .92rem; }
+.data-table th, .data-table td { padding: .85rem 1rem; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.data-table th { background: #FAFAFC; font-weight: 700; color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: rgba(0,0,0,.015); }
+.table-actions { display: inline-flex; gap: .4rem; align-items: center; }
+
+/* ==========================================================================
+   Quick Demo Login Pill Bar
+   ========================================================================== */
+.demo-accounts { background: var(--bg); border: 1.5px dashed var(--line); border-radius: 14px; padding: 1rem; margin-bottom: 1.25rem; text-align: left; }
+.demo-accounts p { margin: 0 0 .6rem; font-size: .84rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.demo-pills { display: flex; flex-wrap: wrap; gap: .5rem; }
+.demo-btn { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .75rem; font-size: .82rem; font-weight: 700; transition: all .15s; }
+.demo-btn:hover { border-color: var(--accent); color: var(--accent-dark); background: var(--accent-soft); }
+
+/* ==========================================================================
+   Action Headers & Subheads
+   ========================================================================== */
+.section-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.section-header h2 { font-size: 1.35rem; }
+
+/* ==========================================================================
+   Booking Cards (Customer Portal)
+   ========================================================================== */
+.booking-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+.booking-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+.booking-card-head { padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: flex-start; gap: .75rem; }
+.booking-card-body { padding: 1rem 1.25rem; flex: 1; display: flex; flex-direction: column; gap: .6rem; font-size: .92rem; }
+.booking-items { background: var(--bg); border-radius: 10px; padding: .75rem; font-size: .86rem; margin-top: .5rem; }
+.booking-items ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+
+/* ==========================================================================
+   Floorplan Mini Table Grid in Dashboard
+   ========================================================================== */
+.table-config-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr auto; gap: .75rem; align-items: center; padding: .75rem; border: 1px solid var(--line); border-radius: 10px; margin-bottom: .6rem; background: var(--card); }
+
 @media (max-width: 900px) {
   .menu-layout { grid-template-columns: 1fr; }
   .cart { position: static; }
