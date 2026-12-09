@@ -267,17 +267,17 @@
             <button type="button" class="demo-btn" data-action="demo-login" data-email="admin@tablemate.com" data-pass="admin123">
               👑 Demo Admin
             </button>
-            <button type="button" class="demo-btn" data-action="demo-login" data-email="toit@tablemate.com" data-pass="partner123">
-              🍺 Toit (Indiranagar)
+            <button type="button" class="demo-btn" data-action="demo-login" data-email="vidyarthi@tablemate.com" data-pass="partner123">
+              🥞 Vidyarthi Bhavan (Basavanagudi)
             </button>
-            <button type="button" class="demo-btn" data-action="demo-login" data-email="meghana@tablemate.com" data-pass="partner123">
-              🍗 Meghana Foods (Koramangala)
+            <button type="button" class="demo-btn" data-action="demo-login" data-email="brahmins@tablemate.com" data-pass="partner123">
+              ☕ Brahmin's Coffee Bar (Basavanagudi)
             </button>
-            <button type="button" class="demo-btn" data-action="demo-login" data-email="truffles@tablemate.com" data-pass="partner123">
-              🍔 Truffles (St. Marks Rd)
+            <button type="button" class="demo-btn" data-action="demo-login" data-email="mtr@tablemate.com" data-pass="partner123">
+              🍛 MTR (Lalbagh Rd)
             </button>
-            <button type="button" class="demo-btn" data-action="demo-login" data-email="aarav@tablemate.com" data-pass="user123">
-              👤 Demo Customer (Aarav)
+            <button type="button" class="demo-btn" data-action="demo-login" data-email="aadesh@tablemate.com" data-pass="user123">
+              👤 Demo Customer (Aadesh)
             </button>
           </div>
         </div>
@@ -313,11 +313,11 @@
         <form id="customerRegisterForm" style="${defaultTab === 'register_user' ? '' : 'display:none;'}">
           <div class="field">
             <label for="custName">Full Name</label>
-            <input id="custName" name="name" required placeholder="e.g. Priya Sharma">
+            <input id="custName" name="name" required placeholder="e.g. Aadesh">
           </div>
           <div class="field">
             <label for="custEmail">Email address</label>
-            <input id="custEmail" name="email" type="email" required placeholder="priya@example.com">
+            <input id="custEmail" name="email" type="email" required placeholder="aadesh@example.com">
           </div>
           <div class="field">
             <label for="custPhone">Phone number (optional)</label>
@@ -336,11 +336,11 @@
           <h3 style="font-size: 1rem; margin: 0 0 .75rem; color: var(--muted);">Owner Details</h3>
           <div class="field">
             <label for="restOwnerName">Your Name</label>
-            <input id="restOwnerName" name="name" required placeholder="e.g. Chef Sanjeev Rao">
+            <input id="restOwnerName" name="name" required placeholder="e.g. Adamya">
           </div>
           <div class="field">
             <label for="restOwnerEmail">Email address</label>
-            <input id="restOwnerEmail" name="email" type="email" required placeholder="sanjeev@dawatkitchen.com">
+            <input id="restOwnerEmail" name="email" type="email" required placeholder="adamya@udupibhavan.com">
           </div>
           <div class="field">
             <label for="restOwnerPass">Password (min 6 characters)</label>
@@ -350,16 +350,16 @@
           <h3 style="font-size: 1rem; margin: 1rem 0 .75rem; color: var(--muted);">Restaurant Information</h3>
           <div class="field">
             <label for="regRestName">Restaurant Name</label>
-            <input id="regRestName" name="restaurantName" required placeholder="e.g. Dawat Kitchen">
+            <input id="regRestName" name="restaurantName" required placeholder="e.g. Sri Krishna Udupi Bhavan">
           </div>
           <div class="field">
             <label for="regRestAddress">Address</label>
-            <input id="regRestAddress" name="address" required placeholder="e.g. 100ft Road, Indiranagar, Bengaluru">
+            <input id="regRestAddress" name="address" required placeholder="e.g. DVG Road, Basavanagudi, Bengaluru">
           </div>
           <div class="two">
             <div class="field">
               <label for="regRestOpen">Opening Time</label>
-              <input id="regRestOpen" name="openingTime" type="time" value="11:00">
+              <input id="regRestOpen" name="openingTime" type="time" value="07:00">
             </div>
             <div class="field">
               <label for="regRestClose">Closing Time</label>
@@ -1964,20 +1964,20 @@
           <form id="adminAddRestForm">
             <div class="field">
               <label for="newRestName">Restaurant Name *</label>
-              <input id="newRestName" name="name" required placeholder="e.g. The Coastal Bistro">
+              <input id="newRestName" name="name" required placeholder="e.g. Udupi Sri Krishna Bhavan">
             </div>
             <div class="field">
               <label for="newRestAddr">Address *</label>
-              <input id="newRestAddr" name="address" required placeholder="Street, area, city">
+              <input id="newRestAddr" name="address" required placeholder="Street, area, Bengaluru">
             </div>
             <div class="two">
               <div class="field">
                 <label for="newRestLat">Latitude</label>
-                <input id="newRestLat" name="lat" type="number" step="any" value="12.9716" required>
+                <input id="newRestLat" name="lat" type="number" step="any" value="12.9427" required>
               </div>
               <div class="field">
                 <label for="newRestLng">Longitude</label>
-                <input id="newRestLng" name="lng" type="number" step="any" value="77.5946" required>
+                <input id="newRestLng" name="lng" type="number" step="any" value="77.5714" required>
               </div>
             </div>
             <div class="two">

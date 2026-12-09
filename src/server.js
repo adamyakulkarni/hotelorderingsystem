@@ -147,8 +147,8 @@ app.post('/api/auth/register', async (req, res) => {
     if (validRole === 'restaurant') {
       const restName = restaurantName || `${name}'s Restaurant`;
       const restAddress = address || 'Central City';
-      const restLat = parseFloat(lat) || 12.9716;
-      const restLng = parseFloat(lng) || 77.5946;
+      const restLat = parseFloat(lat) || 12.9427;
+      const restLng = parseFloat(lng) || 77.5714;
       const restOpen = openingTime || '09:00';
       const restClose = closingTime || '22:00';
       const restImg = imageUrl || 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500';
@@ -319,8 +319,8 @@ app.put('/api/auth/profile', authenticateToken, async (req, res) => {
 // 1. Get Nearby Restaurants
 app.get('/api/restaurants/nearby', async (req, res) => {
   try {
-    const userLat = parseFloat(req.query.lat) || 12.9716;
-    const userLng = parseFloat(req.query.lng) || 77.5946;
+    const userLat = parseFloat(req.query.lat) || 12.9427;
+    const userLng = parseFloat(req.query.lng) || 77.5714;
 
     const [rows] = await pool.query("SELECT * FROM restaurants ORDER BY id ASC");
 
@@ -887,7 +887,7 @@ app.post(['/api/restaurants/register', '/api/partners/register'], async (req, re
     const [restResult] = await pool.query(
       `INSERT INTO restaurants (name, lat, lng, address, image_url, opening_time, closing_time)
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
-      [name, parseFloat(lat) || 12.9716, parseFloat(lng) || 77.5946, address, imageUrl || '', openingTime || '09:00', closingTime || '22:00']
+      [name, parseFloat(lat) || 12.9427, parseFloat(lng) || 77.5714, address, imageUrl || '', openingTime || '09:00', closingTime || '22:00']
     );
     const restaurantId = restResult.insertId;
 
@@ -982,8 +982,8 @@ app.post('/api/admin/restaurants', authenticateToken, requireRole(['admin']), as
       [
         name,
         address,
-        parseFloat(lat) || 12.9716,
-        parseFloat(lng) || 77.5946,
+        parseFloat(lat) || 12.9427,
+        parseFloat(lng) || 77.5714,
         image_url || 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500',
         opening_time || '09:00',
         closing_time || '22:00',

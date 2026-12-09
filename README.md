@@ -34,10 +34,10 @@ Now enhanced with **Role-Based Access Control (RBAC)**, an **Admin Portal**, an 
 | Role | Email | Password | Description |
 | :--- | :--- | :--- | :--- |
 | **Admin** | `admin@tablemate.com` | `admin123` | Full access to Admin Portal & all restaurants |
-| **Partner (Toit)** | `toit@tablemate.com` | `partner123` | Manages Toit Brewpub (Indiranagar) |
-| **Partner (Meghana)** | `meghana@tablemate.com` | `partner123` | Manages Meghana Foods (Koramangala) |
-| **Partner (Truffles)** | `truffles@tablemate.com` | `partner123` | Manages Truffles (St. Marks Road) |
-| **Customer** | `aarav@tablemate.com` | `user123` | Browses venues, books tables & manages My Bookings |
+| **Partner (Vidyarthi Bhavan)** | `vidyarthi@tablemate.com` | `partner123` | Adamya — manages Vidyarthi Bhavan (Basavanagudi) |
+| **Partner (Brahmin's Coffee Bar)** | `brahmins@tablemate.com` | `partner123` | Hithaish — manages Brahmin's Coffee Bar (Basavanagudi) |
+| **Partner (MTR)** | `mtr@tablemate.com` | `partner123` | Abhishek — manages MTR - Mavalli Tiffin Rooms (Lalbagh Rd) |
+| **Customer** | `aadesh@tablemate.com` | `user123` | Aadesh — browses venues, books tables & manages My Bookings |
 
 ---
 
